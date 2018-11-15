@@ -1,1 +1,1 @@
-> FoodIngredientsFirst folder contains the file that successfully scraped and stored as a csv: https://www.foodingredientsfirst.com/news/category/dairy.html
+> [FoodIngredientsFirstWebscraper](https://github.com/aseth99/Webscraper/tree/master/FoodIngredientsFirstWebscraper) folder contains the file that successfully scraped this website for news and stored as a csv: https://www.foodingredientsfirst.com/news/category/dairy.html
