@@ -1,0 +1,1 @@
+> FoodIngredientsFirst folder contains the file that successfully scraped and stored as a csv: https://www.foodingredientsfirst.com/news/category/dairy.html
