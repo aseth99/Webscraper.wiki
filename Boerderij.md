@@ -1,0 +1,1 @@
+Contains the python file that scrapes data from https://www.boerderij.nl
