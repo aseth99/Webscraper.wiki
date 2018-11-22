@@ -11,3 +11,6 @@ Once I started figuring out basic twitter scraping I was able to scrape my home 
 Learnt how to scrape specified user tweets, and store them into json or jsonl files (json l files store each json object into one line, not entirely sure of benefits)
 
 Then spent a while trying to figure out how to turn json files into csv files (older Boerderij and FoodIngredients projects were different, as we were using and converting lxml data into csv files, now we are working with JSON). Simple enough to turn one JSON object into csv, but encountered errors as there were a lot of JSON objects in one file. Coudlnt figure out how to take advantage of JSONL files, as I'm guessing splitting them into separate lines is exactly for this purpose (easier to extract data). Ended up loading all json files into an array (using a loop to append each json object individually, probably inefficient code, can optimize here), then iterate through the json array and print appropriate data into a csv file.  
+
+https://www.youtube.com/watch?v=rMoecnpofc4&index=15&list=PLmcBskOCOOFW1SNrz6_yzCEKGvh65wYb9
+used this video a lot to help mine the data 
