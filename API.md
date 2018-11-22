@@ -1,3 +1,5 @@
+[API](https://github.com/aseth99/Webscraper/tree/master/API) folder contains my first scraping files from discog and twitter
+
 Started learning about APIs and how to extract data from them. Started by learning about generating keys and tokens. 
 
 Started by learning about discogs and how to pull json data files on specific artists based on instructions here: https://www.discogs.com/developers/#page:authentication,header:authentication-discogs-auth-flow
